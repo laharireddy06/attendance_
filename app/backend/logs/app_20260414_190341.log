@@ -1,0 +1,11 @@
+2026-04-14 19:03:41,244 - __main__ - INFO - === Logging system initialized ===
+2026-04-14 19:03:41,822 - __main__ - INFO - Included router: routers.aihub
+2026-04-14 19:03:41,832 - __main__ - WARNING - Failed import: routers.attendance_logs -> cannot import name 'User' from 'models.base' (C:\Projects\attendance\app\backend\models\base.py)
+2026-04-14 19:03:41,838 - __main__ - WARNING - Failed import: routers.attendance_management -> cannot import name 'User' from 'models.base' (C:\Projects\attendance\app\backend\models\base.py)
+2026-04-14 19:03:41,839 - __main__ - WARNING - Failed import: routers.auth -> cannot import name 'User' from 'models.base' (C:\Projects\attendance\app\backend\models\base.py)
+2026-04-14 19:03:41,842 - __main__ - WARNING - Failed import: routers.class_sessions -> cannot import name 'User' from 'models.base' (C:\Projects\attendance\app\backend\models\base.py)
+2026-04-14 19:03:41,843 - __main__ - INFO - Included router: routers.health
+2026-04-14 19:03:41,844 - __main__ - WARNING - Failed import: routers.presence_events -> cannot import name 'User' from 'models.base' (C:\Projects\attendance\app\backend\models\base.py)
+2026-04-14 19:03:41,846 - __main__ - WARNING - Failed import: routers.settings -> cannot import name 'User' from 'models.base' (C:\Projects\attendance\app\backend\models\base.py)
+2026-04-14 19:03:41,848 - __main__ - WARNING - Failed import: routers.storage -> cannot import name 'User' from 'models.base' (C:\Projects\attendance\app\backend\models\base.py)
+2026-04-14 19:03:41,848 - __main__ - WARNING - Failed import: routers.user -> cannot import name 'User' from 'models.base' (C:\Projects\attendance\app\backend\models\base.py)

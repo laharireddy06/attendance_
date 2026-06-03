@@ -1,0 +1,598 @@
+2026-04-22 16:58:52,545 - main - INFO - === Logging system initialized ===
+2026-04-22 16:58:53,918 - main - INFO - Included router: routers.aihub
+2026-04-22 16:58:54,600 - passlib.utils.compat - DEBUG - loaded lazy attr 'SafeConfigParser': <class 'configparser.ConfigParser'>
+2026-04-22 16:58:54,601 - passlib.utils.compat - DEBUG - loaded lazy attr 'NativeStringIO': <class '_io.StringIO'>
+2026-04-22 16:58:54,602 - passlib.utils.compat - DEBUG - loaded lazy attr 'BytesIO': <class '_io.BytesIO'>
+2026-04-22 16:58:54,615 - passlib.registry - DEBUG - registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'>
+2026-04-22 16:58:54,689 - main - INFO - Included router: routers.attendance_logs
+2026-04-22 16:58:54,722 - main - INFO - Included router: routers.attendance_management
+2026-04-22 16:58:54,729 - main - INFO - Included router: routers.auth
+2026-04-22 16:58:54,881 - main - INFO - Included router: routers.class_sessions
+2026-04-22 16:58:54,885 - main - INFO - Included router: routers.health
+2026-04-22 16:58:54,940 - main - INFO - Included router: routers.presence_events
+2026-04-22 16:58:54,967 - main - INFO - Included router: routers.settings
+2026-04-22 16:58:55,017 - main - INFO - Included router: routers.storage
+2026-04-22 16:58:55,028 - main - INFO - Included router: routers.user
+2026-04-22 16:58:55,033 - main - INFO - === Startup initiated ===
+2026-04-22 16:58:55,033 - services.database - DEBUG - [DB_OP] Starting database initialization
+2026-04-22 16:58:55,033 - services.database - INFO - 🔧 Starting database initialization...
+2026-04-22 16:58:55,034 - core.database - INFO - Starting database initialization...
+2026-04-22 16:58:55,034 - core.database - INFO - Normalizing database URL for async compatibility...
+2026-04-22 16:58:55,035 - core.database - DEBUG - Database exists:./attendance.db
+2026-04-22 16:58:55,036 - core.database - INFO - Creating async database engine...
+2026-04-22 16:58:55,036 - core.database - INFO - Using QueuePool with connection pooling for non-Lambda environment
+2026-04-22 16:58:55,094 - core.database - INFO - Database engine created successfully
+2026-04-22 16:58:55,095 - core.database - INFO - Creating async session maker...
+2026-04-22 16:58:55,095 - core.database - INFO - Async session maker created successfully
+2026-04-22 16:58:55,095 - core.database - INFO - Database connection initialized successfully
+2026-04-22 16:58:55,095 - services.database - INFO - 🔧 Database connection initialized, now creating tables if tables not exist...
+2026-04-22 16:58:55,095 - core.database - DEBUG - [DB_OP] Starting create_tables
+2026-04-22 16:58:55,095 - core.database - INFO - 🔧 Starting table creation...
+2026-04-22 16:58:55,099 - aiosqlite - DEBUG - executing <function connect.<locals>.connector at 0x000001D4BABBAA20>
+2026-04-22 16:58:55,106 - aiosqlite - DEBUG - operation <function connect.<locals>.connector at 0x000001D4BABBAA20> completed
+2026-04-22 16:58:55,106 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000001D4BABBC220>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000001D4BABB9D00>, deterministic=True)
+2026-04-22 16:58:55,108 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000001D4BABBC220>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000001D4BABB9D00>, deterministic=True) completed
+2026-04-22 16:58:55,108 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000001D4BABBC220>, 'floor', 1, <built-in function floor>, deterministic=True)
+2026-04-22 16:58:55,109 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000001D4BABBC220>, 'floor', 1, <built-in function floor>, deterministic=True) completed
+2026-04-22 16:58:55,109 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBC220>)
+2026-04-22 16:58:55,110 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBC220>) completed
+2026-04-22 16:58:55,110 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BABC40C0>, 'PRAGMA read_uncommitted', [])
+2026-04-22 16:58:55,113 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BABC40C0>, 'PRAGMA read_uncommitted', []) completed
+2026-04-22 16:58:55,113 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BABC40C0>)
+2026-04-22 16:58:55,113 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BABC40C0>) completed
+2026-04-22 16:58:55,115 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BABC40C0>)
+2026-04-22 16:58:55,115 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BABC40C0>) completed
+2026-04-22 16:58:55,116 - aiosqlite - DEBUG - executing functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000001D4BABBC220>)
+2026-04-22 16:58:55,117 - aiosqlite - DEBUG - operation functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000001D4BABBC220>) completed
+2026-04-22 16:58:55,117 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2026-04-22 16:58:55,117 - sqlalchemy.engine.Engine - INFO - PRAGMA main.table_info("attendance_logs")
+2026-04-22 16:58:55,117 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2026-04-22 16:58:55,117 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBC220>)
+2026-04-22 16:58:55,118 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBC220>) completed
+2026-04-22 16:58:55,118 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BABC46C0>, 'PRAGMA main.table_info("attendance_logs")', ())
+2026-04-22 16:58:55,123 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BABC46C0>, 'PRAGMA main.table_info("attendance_logs")', ()) completed
+2026-04-22 16:58:55,123 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BABC46C0>)
+2026-04-22 16:58:55,123 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BABC46C0>) completed
+2026-04-22 16:58:55,124 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BABC46C0>)
+2026-04-22 16:58:55,124 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BABC46C0>) completed
+2026-04-22 16:58:55,124 - sqlalchemy.engine.Engine - INFO - PRAGMA main.table_info("users")
+2026-04-22 16:58:55,124 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2026-04-22 16:58:55,125 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBC220>)
+2026-04-22 16:58:55,125 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBC220>) completed
+2026-04-22 16:58:55,125 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BABC4940>, 'PRAGMA main.table_info("users")', ())
+2026-04-22 16:58:55,126 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BABC4940>, 'PRAGMA main.table_info("users")', ()) completed
+2026-04-22 16:58:55,126 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BABC4940>)
+2026-04-22 16:58:55,126 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BABC4940>) completed
+2026-04-22 16:58:55,126 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BABC4940>)
+2026-04-22 16:58:55,127 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BABC4940>) completed
+2026-04-22 16:58:55,127 - sqlalchemy.engine.Engine - INFO - PRAGMA main.table_info("oidc_states")
+2026-04-22 16:58:55,127 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2026-04-22 16:58:55,128 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBC220>)
+2026-04-22 16:58:55,128 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBC220>) completed
+2026-04-22 16:58:55,128 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BABC4CC0>, 'PRAGMA main.table_info("oidc_states")', ())
+2026-04-22 16:58:55,130 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BABC4CC0>, 'PRAGMA main.table_info("oidc_states")', ()) completed
+2026-04-22 16:58:55,130 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BABC4CC0>)
+2026-04-22 16:58:55,130 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BABC4CC0>) completed
+2026-04-22 16:58:55,130 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BABC4CC0>)
+2026-04-22 16:58:55,130 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BABC4CC0>) completed
+2026-04-22 16:58:55,130 - sqlalchemy.engine.Engine - INFO - PRAGMA main.table_info("presence_events")
+2026-04-22 16:58:55,131 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2026-04-22 16:58:55,131 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBC220>)
+2026-04-22 16:58:55,131 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBC220>) completed
+2026-04-22 16:58:55,132 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BABC5040>, 'PRAGMA main.table_info("presence_events")', ())
+2026-04-22 16:58:55,132 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BABC5040>, 'PRAGMA main.table_info("presence_events")', ()) completed
+2026-04-22 16:58:55,132 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BABC5040>)
+2026-04-22 16:58:55,133 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BABC5040>) completed
+2026-04-22 16:58:55,133 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BABC5040>)
+2026-04-22 16:58:55,133 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BABC5040>) completed
+2026-04-22 16:58:55,133 - sqlalchemy.engine.Engine - INFO - PRAGMA main.table_info("class_sessions")
+2026-04-22 16:58:55,133 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2026-04-22 16:58:55,135 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBC220>)
+2026-04-22 16:58:55,135 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBC220>) completed
+2026-04-22 16:58:55,135 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BABC53C0>, 'PRAGMA main.table_info("class_sessions")', ())
+2026-04-22 16:58:55,135 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BABC53C0>, 'PRAGMA main.table_info("class_sessions")', ()) completed
+2026-04-22 16:58:55,136 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BABC53C0>)
+2026-04-22 16:58:55,136 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BABC53C0>) completed
+2026-04-22 16:58:55,136 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BABC53C0>)
+2026-04-22 16:58:55,137 - core.database - INFO - Tables initialized successfully
+2026-04-22 16:58:55,137 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BABC53C0>) completed
+2026-04-22 16:58:55,138 - core.database - DEBUG - [DB_OP] Create tables completed in 0.0421s
+2026-04-22 16:58:55,138 - sqlalchemy.engine.Engine - INFO - COMMIT
+2026-04-22 16:58:55,138 - aiosqlite - DEBUG - executing functools.partial(<built-in method commit of sqlite3.Connection object at 0x000001D4BABBC220>)
+2026-04-22 16:58:55,138 - aiosqlite - DEBUG - operation functools.partial(<built-in method commit of sqlite3.Connection object at 0x000001D4BABBC220>) completed
+2026-04-22 16:58:55,139 - aiosqlite - DEBUG - executing functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000001D4BABBC220>)
+2026-04-22 16:58:55,139 - aiosqlite - DEBUG - operation functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000001D4BABBC220>) completed
+2026-04-22 16:58:55,139 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBC220>)
+2026-04-22 16:58:55,140 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBC220>) completed
+2026-04-22 16:58:55,140 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BAB2FC40>, 'SELECT 1', [])
+2026-04-22 16:58:55,141 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BAB2FC40>, 'SELECT 1', []) completed
+2026-04-22 16:58:55,141 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BAB2FC40>)
+2026-04-22 16:58:55,141 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BAB2FC40>) completed
+2026-04-22 16:58:55,141 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BAB2FC40>)
+2026-04-22 16:58:55,141 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BAB2FC40>) completed
+2026-04-22 16:58:55,143 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2026-04-22 16:58:55,144 - sqlalchemy.engine.Engine - INFO - SELECT name FROM sqlite_master WHERE type='table'
+2026-04-22 16:58:55,144 - sqlalchemy.engine.Engine - INFO - [generated in 0.00046s] ()
+2026-04-22 16:58:55,144 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBC220>)
+2026-04-22 16:58:55,144 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBC220>) completed
+2026-04-22 16:58:55,145 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BAB2FC40>, "SELECT name FROM sqlite_master WHERE type='table'", ())
+2026-04-22 16:58:55,145 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BAB2FC40>, "SELECT name FROM sqlite_master WHERE type='table'", ()) completed
+2026-04-22 16:58:55,146 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BAB2FC40>)
+2026-04-22 16:58:55,146 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BAB2FC40>) completed
+2026-04-22 16:58:55,146 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BAB2FC40>)
+2026-04-22 16:58:55,177 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BAB2FC40>) completed
+2026-04-22 16:58:55,178 - sqlalchemy.engine.Engine - INFO - COMMIT
+2026-04-22 16:58:55,195 - aiosqlite - DEBUG - executing functools.partial(<built-in method commit of sqlite3.Connection object at 0x000001D4BABBC220>)
+2026-04-22 16:58:55,195 - aiosqlite - DEBUG - operation functools.partial(<built-in method commit of sqlite3.Connection object at 0x000001D4BABBC220>) completed
+2026-04-22 16:58:55,196 - aiosqlite - DEBUG - executing functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000001D4BABBC220>)
+2026-04-22 16:58:55,196 - aiosqlite - DEBUG - operation functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000001D4BABBC220>) completed
+2026-04-22 16:58:55,196 - core.database - INFO - 🔧 Repairing 5 existing tables...
+2026-04-22 16:58:55,197 - core.database - DEBUG - Checking table structure for: attendance_logs
+2026-04-22 16:58:55,197 - core.database - DEBUG - Checking table structure for: users
+2026-04-22 16:58:55,197 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBC220>)
+2026-04-22 16:58:55,199 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBC220>) completed
+2026-04-22 16:58:55,200 - core.database - DEBUG - Checking table structure for: oidc_states
+2026-04-22 16:58:55,200 - aiosqlite - DEBUG - executing <function connect.<locals>.connector at 0x000001D4BABC8040>
+2026-04-22 16:58:55,201 - core.database - DEBUG - Checking table structure for: presence_events
+2026-04-22 16:58:55,201 - aiosqlite - DEBUG - executing <function connect.<locals>.connector at 0x000001D4BABC8180>
+2026-04-22 16:58:55,201 - aiosqlite - DEBUG - operation <function connect.<locals>.connector at 0x000001D4BABC8040> completed
+2026-04-22 16:58:55,212 - core.database - DEBUG - Checking table structure for: class_sessions
+2026-04-22 16:58:55,213 - aiosqlite - DEBUG - executing <function connect.<locals>.connector at 0x000001D4BABC8400>
+2026-04-22 16:58:55,213 - aiosqlite - DEBUG - operation <function connect.<locals>.connector at 0x000001D4BABC8180> completed
+2026-04-22 16:58:55,215 - aiosqlite - DEBUG - operation <function connect.<locals>.connector at 0x000001D4BABC8400> completed
+2026-04-22 16:58:55,215 - aiosqlite - DEBUG - executing <function connect.<locals>.connector at 0x000001D4BABBADE0>
+2026-04-22 16:58:55,215 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BAB2FDC0>, 'SELECT 1', [])
+2026-04-22 16:58:55,215 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000001D4BABDC220>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000001D4BABB9D00>, deterministic=True)
+2026-04-22 16:58:55,215 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000001D4BABDC8B0>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000001D4BABB9D00>, deterministic=True)
+2026-04-22 16:58:55,215 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000001D4BABBF880>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000001D4BABB9D00>, deterministic=True)
+2026-04-22 16:58:55,216 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BAB2FDC0>, 'SELECT 1', []) completed
+2026-04-22 16:58:55,216 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000001D4BABDC220>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000001D4BABB9D00>, deterministic=True) completed
+2026-04-22 16:58:55,216 - aiosqlite - DEBUG - operation <function connect.<locals>.connector at 0x000001D4BABBADE0> completed
+2026-04-22 16:58:55,216 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000001D4BABDC8B0>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000001D4BABB9D00>, deterministic=True) completed
+2026-04-22 16:58:55,216 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000001D4BABBF880>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000001D4BABB9D00>, deterministic=True) completed
+2026-04-22 16:58:55,217 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BAB2FDC0>)
+2026-04-22 16:58:55,217 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000001D4BABDC220>, 'floor', 1, <built-in function floor>, deterministic=True)
+2026-04-22 16:58:55,217 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000001D4BABDCB80>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000001D4BABB9D00>, deterministic=True)
+2026-04-22 16:58:55,218 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000001D4BABDC8B0>, 'floor', 1, <built-in function floor>, deterministic=True)
+2026-04-22 16:58:55,218 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000001D4BABBF880>, 'floor', 1, <built-in function floor>, deterministic=True)
+2026-04-22 16:58:55,218 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000001D4BABDC220>, 'floor', 1, <built-in function floor>, deterministic=True) completed
+2026-04-22 16:58:55,218 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BAB2FDC0>) completed
+2026-04-22 16:58:55,219 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2026-04-22 16:58:55,219 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000001D4BABDCB80>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000001D4BABB9D00>, deterministic=True) completed
+2026-04-22 16:58:55,219 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000001D4BABDC8B0>, 'floor', 1, <built-in function floor>, deterministic=True) completed
+2026-04-22 16:58:55,220 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000001D4BABBF880>, 'floor', 1, <built-in function floor>, deterministic=True) completed
+2026-04-22 16:58:55,220 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BAB2FDC0>)
+2026-04-22 16:58:55,220 - sqlalchemy.engine.Engine - INFO - PRAGMA table_info(oidc_states)
+2026-04-22 16:58:55,221 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BAB2FDC0>) completed
+2026-04-22 16:58:55,221 - sqlalchemy.engine.Engine - INFO - [generated in 0.00074s] ()
+2026-04-22 16:58:55,221 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABDC220>)
+2026-04-22 16:58:55,221 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000001D4BABDCB80>, 'floor', 1, <built-in function floor>, deterministic=True)
+2026-04-22 16:58:55,221 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2026-04-22 16:58:55,221 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABDC220>) completed
+2026-04-22 16:58:55,222 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000001D4BABDCB80>, 'floor', 1, <built-in function floor>, deterministic=True) completed
+2026-04-22 16:58:55,222 - sqlalchemy.engine.Engine - INFO - PRAGMA table_info(presence_events)
+2026-04-22 16:58:55,222 - sqlalchemy.engine.Engine - INFO - [generated in 0.00054s] ()
+2026-04-22 16:58:55,224 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABDC8B0>)
+2026-04-22 16:58:55,224 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2026-04-22 16:58:55,224 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABDC8B0>) completed
+2026-04-22 16:58:55,224 - sqlalchemy.engine.Engine - INFO - PRAGMA table_info(users)
+2026-04-22 16:58:55,225 - sqlalchemy.engine.Engine - INFO - [generated in 0.00039s] ()
+2026-04-22 16:58:55,225 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBF880>)
+2026-04-22 16:58:55,225 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2026-04-22 16:58:55,225 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBF880>) completed
+2026-04-22 16:58:55,226 - sqlalchemy.engine.Engine - INFO - PRAGMA table_info(attendance_logs)
+2026-04-22 16:58:55,226 - sqlalchemy.engine.Engine - INFO - [generated in 0.00037s] ()
+2026-04-22 16:58:55,226 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBC220>)
+2026-04-22 16:58:55,227 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BABC65C0>, 'PRAGMA table_info(oidc_states)', ())
+2026-04-22 16:58:55,227 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2026-04-22 16:58:55,227 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABBC220>) completed
+2026-04-22 16:58:55,227 - sqlalchemy.engine.Engine - INFO - PRAGMA table_info(class_sessions)
+2026-04-22 16:58:55,227 - sqlalchemy.engine.Engine - INFO - [generated in 0.00033s] ()
+2026-04-22 16:58:55,227 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BABC65C0>, 'PRAGMA table_info(oidc_states)', ()) completed
+2026-04-22 16:58:55,228 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABDCB80>)
+2026-04-22 16:58:55,228 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BABC67C0>, 'PRAGMA table_info(users)', ())
+2026-04-22 16:58:55,228 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BABC65C0>)
+2026-04-22 16:58:55,228 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BABC69C0>, 'PRAGMA table_info(presence_events)', ())
+2026-04-22 16:58:55,229 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BAB2FDC0>, 'PRAGMA table_info(attendance_logs)', ())
+2026-04-22 16:58:55,229 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000001D4BABDCB80>) completed
+2026-04-22 16:58:55,229 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BABC65C0>) completed
+2026-04-22 16:58:55,230 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BAB2FDC0>, 'PRAGMA table_info(attendance_logs)', ()) completed
+2026-04-22 16:58:55,230 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BABC62C0>, 'PRAGMA table_info(class_sessions)', ())
+2026-04-22 16:58:55,230 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BABC67C0>, 'PRAGMA table_info(users)', ()) completed
+2026-04-22 16:58:55,230 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BABC65C0>)
+2026-04-22 16:58:55,230 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BAB2FDC0>)
+2026-04-22 16:58:55,230 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BABC69C0>, 'PRAGMA table_info(presence_events)', ()) completed
+2026-04-22 16:58:55,231 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BABC67C0>)
+2026-04-22 16:58:55,231 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BABC65C0>) completed
+2026-04-22 16:58:55,232 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BABC69C0>)
+2026-04-22 16:58:55,231 - sqlalchemy.engine.Engine - INFO - COMMIT
+2026-04-22 16:58:55,232 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000001D4BABC62C0>, 'PRAGMA table_info(class_sessions)', ()) completed
+2026-04-22 16:58:55,232 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BAB2FDC0>) completed
+2026-04-22 16:58:55,232 - aiosqlite - DEBUG - executing functools.partial(<built-in method commit of sqlite3.Connection object at 0x000001D4BABDC220>)
+2026-04-22 16:58:55,232 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BABC62C0>)
+2026-04-22 16:58:55,233 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BAB2FDC0>)
+2026-04-22 16:58:55,234 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BABC67C0>) completed
+2026-04-22 16:58:55,234 - aiosqlite - DEBUG - operation functools.partial(<built-in method commit of sqlite3.Connection object at 0x000001D4BABDC220>) completed
+2026-04-22 16:58:55,234 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BABC69C0>) completed
+2026-04-22 16:58:55,234 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BAB2FDC0>) completed
+2026-04-22 16:58:55,234 - sqlalchemy.engine.Engine - INFO - COMMIT
+2026-04-22 16:58:55,234 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BABC67C0>)
+2026-04-22 16:58:55,235 - aiosqlite - DEBUG - executing functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000001D4BABDC220>)
+2026-04-22 16:58:55,235 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BABC69C0>)
+2026-04-22 16:58:55,235 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000001D4BABC62C0>) completed
+2026-04-22 16:58:55,235 - aiosqlite - DEBUG - executing functools.partial(<built-in method commit of sqlite3.Connection object at 0x000001D4BABBC220>)
+2026-04-22 16:58:55,235 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BABC67C0>) completed
+2026-04-22 16:58:55,236 - aiosqlite - DEBUG - operation functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000001D4BABDC220>) completed
+2026-04-22 16:58:55,236 - sqlalchemy.engine.Engine - INFO - COMMIT
+2026-04-22 16:58:55,236 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BABC69C0>) completed
+2026-04-22 16:58:55,236 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BABC62C0>)
+2026-04-22 16:58:55,237 - aiosqlite - DEBUG - operation functools.partial(<built-in method commit of sqlite3.Connection object at 0x000001D4BABBC220>) completed
+2026-04-22 16:58:55,237 - aiosqlite - DEBUG - executing functools.partial(<built-in method commit of sqlite3.Connection object at 0x000001D4BABBF880>)
+2026-04-22 16:58:55,237 - sqlalchemy.engine.Engine - INFO - COMMIT
+2026-04-22 16:58:55,239 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000001D4BABC62C0>) completed
+2026-04-22 16:58:55,239 - aiosqlite - DEBUG - operation functools.partial(<built-in method commit of sqlite3.Connection object at 0x000001D4BABBF880>) completed
+2026-04-22 16:58:55,240 - aiosqlite - DEBUG - executing functools.partial(<built-in method commit of sqlite3.Connection object at 0x000001D4BABDC8B0>)
+2026-04-22 16:58:55,240 - aiosqlite - DEBUG - executing functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000001D4BABBC220>)
+2026-04-22 16:58:55,240 - core.database - DEBUG - Table oidc_states structure is up to date
+2026-04-22 16:58:55,241 - aiosqlite - DEBUG - operation functools.partial(<built-in method commit of sqlite3.Connection object at 0x000001D4BABDC8B0>) completed
+2026-04-22 16:58:55,241 - aiosqlite - DEBUG - operation functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000001D4BABBC220>) completed
+2026-04-22 16:58:55,241 - core.database - INFO - Table oidc_states repaired in 0.04s
+2026-04-22 16:58:55,241 - sqlalchemy.engine.Engine - INFO - COMMIT
+2026-04-22 16:58:55,243 - aiosqlite - DEBUG - executing functools.partial(<built-in method commit of sqlite3.Connection object at 0x000001D4BABDCB80>)
+2026-04-22 16:58:55,243 - aiosqlite - DEBUG - executing functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000001D4BABBF880>)
+2026-04-22 16:58:55,243 - aiosqlite - DEBUG - operation functools.partial(<built-in method commit of sqlite3.Connection object at 0x000001D4BABDCB80>) completed
+2026-04-22 16:58:55,243 - core.database - DEBUG - Table attendance_logs structure is up to date
+2026-04-22 16:58:55,243 - aiosqlite - DEBUG - executing functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000001D4BABDC8B0>)
+2026-04-22 16:58:55,243 - aiosqlite - DEBUG - operation functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000001D4BABBF880>) completed
+2026-04-22 16:58:55,244 - core.database - INFO - Table attendance_logs repaired in 0.05s
+2026-04-22 16:58:55,244 - aiosqlite - DEBUG - operation functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000001D4BABDC8B0>) completed
+2026-04-22 16:58:55,244 - aiosqlite - DEBUG - executing functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000001D4BABDCB80>)
+2026-04-22 16:58:55,244 - core.database - DEBUG - Table users structure is up to date
+2026-04-22 16:58:55,245 - aiosqlite - DEBUG - operation functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000001D4BABDCB80>) completed
+2026-04-22 16:58:55,245 - core.database - INFO - Table users repaired in 0.05s
+2026-04-22 16:58:55,245 - core.database - DEBUG - Table presence_events structure is up to date
+2026-04-22 16:58:55,245 - core.database - INFO - Table presence_events repaired in 0.04s
+2026-04-22 16:58:55,247 - core.database - DEBUG - Table class_sessions structure is up to date
+2026-04-22 16:58:55,247 - core.database - INFO - Table class_sessions repaired in 0.03s
+2026-04-22 16:58:55,247 - core.database - INFO - 🔧 Table structure repair completed in 0.1076s
+2026-04-22 16:58:55,247 - services.database - INFO - 🔧 Table creation completed
+2026-04-22 16:58:55,248 - services.database - INFO - Database initialized successfully
+2026-04-22 16:58:55,248 - services.database - DEBUG - [DB_OP] Database initialization completed in 0.2149s
+2026-04-22 16:58:55,248 - services.mock_data - INFO - mock_data directory not found, skipping mock initialization
+2026-04-22 16:58:55,248 - main - INFO - === Startup completed ===
+2026-04-22 16:59:17,456 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-04-22 16:59:17,457 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0014s
+2026-04-22 16:59:17,501 - dependencies.auth - ERROR - Authentication error: 401: Invalid token
+2026-04-22 16:59:17,502 - core.database - ERROR - Database session error: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 603, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
+2026-04-22 16:59:17,581 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.1254s
+2026-04-22 16:59:17,585 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-04-22 16:59:17,585 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0000s
+2026-04-22 16:59:17,586 - dependencies.auth - ERROR - Authentication error: 401: Invalid token
+2026-04-22 16:59:17,586 - core.database - ERROR - Database session error: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 603, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
+2026-04-22 16:59:17,591 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.0057s
+2026-04-22 16:59:17,591 - core.database - ERROR - Failed to create database session: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 603, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
+2026-04-22 16:59:17,595 - core.database - ERROR - Failed to create database session: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 603, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
+2026-04-22 16:59:34,210 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-04-22 16:59:34,211 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0015s
+2026-04-22 16:59:34,215 - dependencies.auth - ERROR - Authentication error: 401: Invalid token
+2026-04-22 16:59:34,215 - core.database - ERROR - Database session error: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 603, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
+2026-04-22 16:59:34,220 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.0103s
+2026-04-22 16:59:34,222 - core.database - ERROR - Failed to create database session: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 603, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
+2026-04-22 16:59:42,786 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-04-22 16:59:42,787 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0000s
+2026-04-22 16:59:42,791 - dependencies.auth - ERROR - Authentication error: 401: Invalid token
+2026-04-22 16:59:42,792 - core.database - ERROR - Database session error: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 603, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
+2026-04-22 16:59:42,797 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.0112s
+2026-04-22 16:59:42,801 - core.database - ERROR - Failed to create database session: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 603, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials

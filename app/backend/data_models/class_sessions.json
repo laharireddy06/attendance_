@@ -1,0 +1,46 @@
+{
+    "title": "class_sessions",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "Teacher who created the session"
+        },
+        "title": {
+            "type": "string",
+            "description": "Class name"
+        },
+        "description": {
+            "type": "string",
+            "description": "Class description"
+        },
+        "duration_minutes": {
+            "type": "integer",
+            "description": "Duration in minutes, e.g. 60"
+        },
+        "check_interval_seconds": {
+            "type": "integer",
+            "description": "Face check interval in seconds, e.g. 10"
+        },
+        "status": {
+            "type": "string",
+            "description": "Session status: active/completed/scheduled"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "title",
+        "duration_minutes",
+        "status"
+    ]
+}

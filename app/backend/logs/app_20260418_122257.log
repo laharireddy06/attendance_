@@ -1,0 +1,15 @@
+2026-04-18 12:22:57,059 - main - INFO - === Logging system initialized ===
+2026-04-18 12:22:58,652 - main - INFO - Included router: routers.aihub
+2026-04-18 12:23:00,170 - passlib.utils.compat - DEBUG - loaded lazy attr 'SafeConfigParser': <class 'configparser.ConfigParser'>
+2026-04-18 12:23:00,170 - passlib.utils.compat - DEBUG - loaded lazy attr 'NativeStringIO': <class '_io.StringIO'>
+2026-04-18 12:23:00,171 - passlib.utils.compat - DEBUG - loaded lazy attr 'BytesIO': <class '_io.BytesIO'>
+2026-04-18 12:23:00,185 - passlib.registry - DEBUG - registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'>
+2026-04-18 12:23:00,305 - main - INFO - Included router: routers.attendance_logs
+2026-04-18 12:23:00,432 - main - INFO - Included router: routers.attendance_management
+2026-04-18 12:23:00,458 - main - INFO - Included router: routers.auth
+2026-04-18 12:23:00,488 - main - WARNING - Failed import: routers.class_sessions -> cannot import name 'Class_sessionsService' from 'services.class_sessions' (C:\Projects\attendance\app\backend\services\class_sessions.py)
+2026-04-18 12:23:00,495 - main - INFO - Included router: routers.health
+2026-04-18 12:23:00,704 - main - INFO - Included router: routers.presence_events
+2026-04-18 12:23:00,753 - main - INFO - Included router: routers.settings
+2026-04-18 12:23:00,826 - main - INFO - Included router: routers.storage
+2026-04-18 12:23:00,921 - main - INFO - Included router: routers.user

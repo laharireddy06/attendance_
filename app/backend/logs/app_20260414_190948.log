@@ -1,0 +1,15 @@
+2026-04-14 19:09:48,255 - __main__ - INFO - === Logging system initialized ===
+2026-04-14 19:09:48,839 - __main__ - INFO - Included router: routers.aihub
+2026-04-14 19:09:48,925 - passlib.utils.compat - DEBUG - loaded lazy attr 'SafeConfigParser': <class 'configparser.ConfigParser'>
+2026-04-14 19:09:48,925 - passlib.utils.compat - DEBUG - loaded lazy attr 'NativeStringIO': <class '_io.StringIO'>
+2026-04-14 19:09:48,926 - passlib.utils.compat - DEBUG - loaded lazy attr 'BytesIO': <class '_io.BytesIO'>
+2026-04-14 19:09:48,930 - passlib.registry - DEBUG - registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'>
+2026-04-14 19:09:48,979 - __main__ - INFO - Included router: routers.attendance_logs
+2026-04-14 19:09:49,000 - __main__ - INFO - Included router: routers.attendance_management
+2026-04-14 19:09:49,006 - __main__ - INFO - Included router: routers.auth
+2026-04-14 19:09:49,083 - __main__ - INFO - Included router: routers.class_sessions
+2026-04-14 19:09:49,084 - __main__ - INFO - Included router: routers.health
+2026-04-14 19:09:49,122 - __main__ - INFO - Included router: routers.presence_events
+2026-04-14 19:09:49,142 - __main__ - INFO - Included router: routers.settings
+2026-04-14 19:09:49,175 - __main__ - INFO - Included router: routers.storage
+2026-04-14 19:09:49,177 - __main__ - WARNING - Failed import: routers.user -> cannot import name 'UserService' from partially initialized module 'services.user' (most likely due to a circular import) (C:\Projects\attendance\app\backend\services\user.py)

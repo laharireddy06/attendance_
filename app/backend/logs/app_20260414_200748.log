@@ -1,0 +1,33 @@
+2026-04-14 20:07:48,411 - main - INFO - === Logging system initialized ===
+2026-04-14 20:07:50,580 - main - INFO - Included router: routers.aihub
+2026-04-14 20:07:50,778 - passlib.utils.compat - DEBUG - loaded lazy attr 'SafeConfigParser': <class 'configparser.ConfigParser'>
+2026-04-14 20:07:50,778 - passlib.utils.compat - DEBUG - loaded lazy attr 'NativeStringIO': <class '_io.StringIO'>
+2026-04-14 20:07:50,779 - passlib.utils.compat - DEBUG - loaded lazy attr 'BytesIO': <class '_io.BytesIO'>
+2026-04-14 20:07:50,788 - passlib.registry - DEBUG - registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'>
+2026-04-14 20:07:50,970 - main - INFO - Included router: routers.attendance_logs
+2026-04-14 20:07:51,031 - main - INFO - Included router: routers.attendance_management
+2026-04-14 20:07:51,048 - main - INFO - Included router: routers.auth
+2026-04-14 20:07:51,246 - main - INFO - Included router: routers.class_sessions
+2026-04-14 20:07:51,248 - main - INFO - Included router: routers.health
+2026-04-14 20:07:51,326 - main - INFO - Included router: routers.presence_events
+2026-04-14 20:07:51,352 - main - INFO - Included router: routers.settings
+2026-04-14 20:07:51,403 - main - INFO - Included router: routers.storage
+2026-04-14 20:07:51,413 - main - INFO - Included router: routers.user
+2026-04-14 20:07:51,414 - main - INFO - === Startup initiated ===
+2026-04-14 20:07:51,414 - services.database - DEBUG - [DB_OP] Starting database initialization
+2026-04-14 20:07:51,414 - services.database - INFO - 🔧 Starting database initialization...
+2026-04-14 20:07:51,415 - core.database - INFO - Starting database initialization...
+2026-04-14 20:07:51,415 - core.database - INFO - Normalizing database URL for async compatibility...
+2026-04-14 20:07:51,416 - core.database - DEBUG - Database exists:./attendance.db
+2026-04-14 20:07:51,416 - core.database - INFO - Creating async database engine...
+2026-04-14 20:07:51,416 - core.database - INFO - Using QueuePool with connection pooling for non-Lambda environment
+2026-04-14 20:07:51,452 - core.database - INFO - Database engine created successfully
+2026-04-14 20:07:51,452 - core.database - INFO - Creating async session maker...
+2026-04-14 20:07:51,453 - core.database - INFO - Async session maker created successfully
+2026-04-14 20:07:51,453 - core.database - INFO - Database connection initialized successfully
+2026-04-14 20:07:51,453 - services.database - INFO - 🔧 Database connection initialized, now creating tables if tables not exist...
+2026-04-14 20:07:51,453 - core.database - DEBUG - [DB_OP] Starting create_tables
+2026-04-14 20:07:51,453 - core.database - INFO - 🔧 Starting table creation...
+2026-04-14 20:07:51,456 - aiosqlite - DEBUG - executing <function connect.<locals>.connector at 0x000002870F088F40>
+2026-04-14 20:07:51,457 - aiosqlite - DEBUG - operation <function connect.<locals>.connector at 0x000002870F088F40> completed
+2026-04-14 20:07:51,459 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002870F037E20>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000002870F088220>, deterministic=True)

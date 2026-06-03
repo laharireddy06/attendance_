@@ -1,0 +1,37 @@
+{
+    "title": "presence_events",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "Student user ID"
+        },
+        "session_id": {
+            "type": "integer",
+            "description": "Reference to class_sessions"
+        },
+        "event_type": {
+            "type": "string",
+            "description": "Event type: face_detected/face_lost/quiz_answered/action_completed"
+        },
+        "timestamp": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Event timestamp"
+        },
+        "details": {
+            "type": "string",
+            "description": "JSON string with extra event data"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "session_id",
+        "event_type"
+    ]
+}

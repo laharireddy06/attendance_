@@ -1,0 +1,56 @@
+{
+    "title": "attendance_logs",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "Student user ID"
+        },
+        "session_id": {
+            "type": "integer",
+            "description": "Reference to class_sessions"
+        },
+        "session_title": {
+            "type": "string",
+            "description": "Class session title for display"
+        },
+        "face_verified": {
+            "type": "boolean",
+            "description": "Whether face was verified"
+        },
+        "total_checks": {
+            "type": "integer",
+            "description": "Total presence checks performed"
+        },
+        "present_checks": {
+            "type": "integer",
+            "description": "Number of checks where student was present"
+        },
+        "quiz_score": {
+            "type": "integer",
+            "description": "Score from anti-cheat quizzes"
+        },
+        "final_status": {
+            "type": "string",
+            "description": "Final attendance status: present/absent/partial"
+        },
+        "attendance_percentage": {
+            "type": "number",
+            "description": "Calculated attendance percentage"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Creation timestamp"
+        }
+    },
+    "required": [
+        "id",
+        "user_id",
+        "session_id"
+    ]
+}

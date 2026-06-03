@@ -1,0 +1,697 @@
+2026-04-15 22:23:47,752 - main - INFO - === Logging system initialized ===
+2026-04-15 22:23:50,040 - main - INFO - Included router: routers.aihub
+2026-04-15 22:23:51,377 - passlib.utils.compat - DEBUG - loaded lazy attr 'SafeConfigParser': <class 'configparser.ConfigParser'>
+2026-04-15 22:23:51,378 - passlib.utils.compat - DEBUG - loaded lazy attr 'NativeStringIO': <class '_io.StringIO'>
+2026-04-15 22:23:51,378 - passlib.utils.compat - DEBUG - loaded lazy attr 'BytesIO': <class '_io.BytesIO'>
+2026-04-15 22:23:51,393 - passlib.registry - DEBUG - registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'>
+2026-04-15 22:23:51,514 - main - INFO - Included router: routers.attendance_logs
+2026-04-15 22:23:51,577 - main - INFO - Included router: routers.attendance_management
+2026-04-15 22:23:51,598 - main - INFO - Included router: routers.auth
+2026-04-15 22:23:51,924 - main - INFO - Included router: routers.class_sessions
+2026-04-15 22:23:51,931 - main - INFO - Included router: routers.health
+2026-04-15 22:23:52,013 - main - INFO - Included router: routers.presence_events
+2026-04-15 22:23:52,052 - main - INFO - Included router: routers.settings
+2026-04-15 22:23:52,120 - main - INFO - Included router: routers.storage
+2026-04-15 22:23:52,136 - main - INFO - Included router: routers.user
+2026-04-15 22:23:52,144 - main - INFO - === Startup initiated ===
+2026-04-15 22:23:52,145 - services.database - DEBUG - [DB_OP] Starting database initialization
+2026-04-15 22:23:52,145 - services.database - INFO - 🔧 Starting database initialization...
+2026-04-15 22:23:52,146 - core.database - INFO - Starting database initialization...
+2026-04-15 22:23:52,146 - core.database - INFO - Normalizing database URL for async compatibility...
+2026-04-15 22:23:52,148 - core.database - DEBUG - Database exists:./attendance.db
+2026-04-15 22:23:52,148 - core.database - INFO - Creating async database engine...
+2026-04-15 22:23:52,149 - core.database - INFO - Using QueuePool with connection pooling for non-Lambda environment
+2026-04-15 22:23:52,225 - core.database - INFO - Database engine created successfully
+2026-04-15 22:23:52,225 - core.database - INFO - Creating async session maker...
+2026-04-15 22:23:52,226 - core.database - INFO - Async session maker created successfully
+2026-04-15 22:23:52,227 - core.database - INFO - Database connection initialized successfully
+2026-04-15 22:23:52,227 - services.database - INFO - 🔧 Database connection initialized, now creating tables if tables not exist...
+2026-04-15 22:23:52,227 - core.database - DEBUG - [DB_OP] Starting create_tables
+2026-04-15 22:23:52,227 - core.database - INFO - 🔧 Starting table creation...
+2026-04-15 22:23:52,230 - aiosqlite - DEBUG - executing <function connect.<locals>.connector at 0x0000025DAB2B2700>
+2026-04-15 22:23:52,242 - aiosqlite - DEBUG - operation <function connect.<locals>.connector at 0x0000025DAB2B2700> completed
+2026-04-15 22:23:52,244 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x0000025DAB2B8220>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x0000025DAB2B19E0>, deterministic=True)
+2026-04-15 22:23:52,247 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x0000025DAB2B8220>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x0000025DAB2B19E0>, deterministic=True) completed
+2026-04-15 22:23:52,247 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x0000025DAB2B8220>, 'floor', 1, <built-in function floor>, deterministic=True)
+2026-04-15 22:23:52,248 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x0000025DAB2B8220>, 'floor', 1, <built-in function floor>, deterministic=True) completed
+2026-04-15 22:23:52,249 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x0000025DAB2B8220>)
+2026-04-15 22:23:52,250 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x0000025DAB2B8220>) completed
+2026-04-15 22:23:52,250 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x0000025DAB2C00C0>, 'PRAGMA read_uncommitted', [])
+2026-04-15 22:23:52,254 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x0000025DAB2C00C0>, 'PRAGMA read_uncommitted', []) completed
+2026-04-15 22:23:52,255 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x0000025DAB2C00C0>)
+2026-04-15 22:23:52,257 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x0000025DAB2C00C0>) completed
+2026-04-15 22:23:52,257 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x0000025DAB2C00C0>)
+2026-04-15 22:23:52,258 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x0000025DAB2C00C0>) completed
+2026-04-15 22:23:52,259 - aiosqlite - DEBUG - executing functools.partial(<built-in method rollback of sqlite3.Connection object at 0x0000025DAB2B8220>)
+2026-04-15 22:23:52,260 - aiosqlite - DEBUG - operation functools.partial(<built-in method rollback of sqlite3.Connection object at 0x0000025DAB2B8220>) completed
+2026-04-15 22:23:52,262 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2026-04-15 22:23:52,263 - sqlalchemy.engine.Engine - INFO - PRAGMA main.table_info("attendance_logs")
+2026-04-15 22:23:52,264 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2026-04-15 22:23:52,264 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x0000025DAB2B8220>)
+2026-04-15 22:23:52,265 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x0000025DAB2B8220>) completed
+2026-04-15 22:23:52,265 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x0000025DAB2C06C0>, 'PRAGMA main.table_info("attendance_logs")', ())
+2026-04-15 22:23:52,272 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x0000025DAB2C06C0>, 'PRAGMA main.table_info("attendance_logs")', ()) completed
+2026-04-15 22:23:52,274 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x0000025DAB2C06C0>)
+2026-04-15 22:23:52,279 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x0000025DAB2C06C0>) completed
+2026-04-15 22:23:52,280 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x0000025DAB2C06C0>)
+2026-04-15 22:23:52,280 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x0000025DAB2C06C0>) completed
+2026-04-15 22:23:52,282 - sqlalchemy.engine.Engine - INFO - PRAGMA main.table_info("users")
+2026-04-15 22:23:52,282 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2026-04-15 22:23:52,283 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x0000025DAB2B8220>)
+2026-04-15 22:23:52,283 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x0000025DAB2B8220>) completed
+2026-04-15 22:23:52,284 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x0000025DAB2C0940>, 'PRAGMA main.table_info("users")', ())
+2026-04-15 22:23:52,285 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x0000025DAB2C0940>, 'PRAGMA main.table_info("users")', ()) completed
+2026-04-15 22:23:52,286 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x0000025DAB2C0940>)
+2026-04-15 22:23:52,287 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x0000025DAB2C0940>) completed
+2026-04-15 22:23:52,287 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x0000025DAB2C0940>)
+2026-04-15 22:23:52,288 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x0000025DAB2C0940>) completed
+2026-04-15 22:23:52,289 - sqlalchemy.engine.Engine - INFO - PRAGMA main.table_info("oidc_states")
+2026-04-15 22:23:52,293 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2026-04-15 22:23:52,295 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x0000025DAB2B8220>)
+2026-04-15 22:23:52,296 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x0000025DAB2B8220>) completed
+2026-04-15 22:23:52,296 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x0000025DAB2C0CC0>, 'PRAGMA main.table_info("oidc_states")', ())
+2026-04-15 22:23:52,297 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x0000025DAB2C0CC0>, 'PRAGMA main.table_info("oidc_states")', ()) completed
+2026-04-15 22:23:52,298 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x0000025DAB2C0CC0>)
+2026-04-15 22:23:52,300 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x0000025DAB2C0CC0>) completed
+2026-04-15 22:23:52,300 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x0000025DAB2C0CC0>)
+2026-04-15 22:23:52,302 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x0000025DAB2C0CC0>) completed
+2026-04-15 22:23:52,303 - sqlalchemy.engine.Engine - INFO - PRAGMA main.table_info("presence_events")
+2026-04-15 22:23:52,303 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2026-04-15 22:23:52,304 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x0000025DAB2B8220>)
+2026-04-15 22:23:52,305 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x0000025DAB2B8220>) completed
+2026-04-15 22:23:52,308 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x0000025DAB2C1040>, 'PRAGMA main.table_info("presence_events")', ())
+2026-04-15 22:23:52,311 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x0000025DAB2C1040>, 'PRAGMA main.table_info("presence_events")', ()) completed
+2026-04-15 22:23:52,313 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x0000025DAB2C1040>)
+2026-04-15 22:23:52,314 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x0000025DAB2C1040>) completed
+2026-04-15 22:23:52,315 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x0000025DAB2C1040>)
+2026-04-15 22:23:52,317 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x0000025DAB2C1040>) completed
+2026-04-15 22:23:52,317 - sqlalchemy.engine.Engine - INFO - PRAGMA main.table_info("class_sessions")
+2026-04-15 22:23:52,317 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2026-04-15 22:23:52,317 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x0000025DAB2B8220>)
+2026-04-15 22:23:52,319 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x0000025DAB2B8220>) completed
+2026-04-15 22:23:52,320 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x0000025DAB2C13C0>, 'PRAGMA main.table_info("class_sessions")', ())
+2026-04-15 22:23:52,321 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x0000025DAB2C13C0>, 'PRAGMA main.table_info("class_sessions")', ()) completed
+2026-04-15 22:23:52,321 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x0000025DAB2C13C0>)
+2026-04-15 22:23:52,322 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x0000025DAB2C13C0>) completed
+2026-04-15 22:23:52,323 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x0000025DAB2C13C0>)
+2026-04-15 22:23:52,324 - core.database - INFO - Tables initialized successfully
+2026-04-15 22:23:52,324 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x0000025DAB2C13C0>) completed
+2026-04-15 22:23:52,326 - core.database - DEBUG - [DB_OP] Create tables completed in 0.0981s
+2026-04-15 22:23:52,328 - sqlalchemy.engine.Engine - INFO - COMMIT
+2026-04-15 22:23:52,329 - aiosqlite - DEBUG - executing functools.partial(<built-in method commit of sqlite3.Connection object at 0x0000025DAB2B8220>)
+2026-04-15 22:23:52,329 - aiosqlite - DEBUG - operation functools.partial(<built-in method commit of sqlite3.Connection object at 0x0000025DAB2B8220>) completed
+2026-04-15 22:23:52,330 - aiosqlite - DEBUG - executing functools.partial(<built-in method rollback of sqlite3.Connection object at 0x0000025DAB2B8220>)
+2026-04-15 22:23:52,331 - aiosqlite - DEBUG - operation functools.partial(<built-in method rollback of sqlite3.Connection object at 0x0000025DAB2B8220>) completed
+2026-04-15 22:23:52,331 - services.database - INFO - 🔧 Table creation completed
+2026-04-15 22:23:52,331 - services.database - INFO - Database initialized successfully
+2026-04-15 22:23:52,331 - services.database - DEBUG - [DB_OP] Database initialization completed in 0.1855s
+2026-04-15 22:23:52,332 - services.mock_data - INFO - mock_data directory not found, skipping mock initialization
+2026-04-15 22:23:52,332 - main - INFO - === Startup completed ===
+2026-04-15 22:31:55,706 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-04-15 22:31:55,707 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0010s
+2026-04-15 22:31:55,754 - dependencies.auth - ERROR - Authentication error: 401: Invalid token
+2026-04-15 22:31:55,754 - core.database - ERROR - Database session error: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 534, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
+2026-04-15 22:31:55,846 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.1405s
+2026-04-15 22:31:55,847 - core.database - ERROR - Failed to create database session: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 534, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
+2026-04-15 22:37:13,243 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-04-15 22:37:13,244 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0010s
+2026-04-15 22:37:13,245 - dependencies.auth - ERROR - Authentication error: 401: Invalid token
+2026-04-15 22:37:13,245 - core.database - ERROR - Database session error: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 534, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
+2026-04-15 22:37:13,248 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.0050s
+2026-04-15 22:37:13,249 - core.database - ERROR - Failed to create database session: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 534, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
+2026-04-15 22:43:12,000 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-04-15 22:43:12,003 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0010s
+2026-04-15 22:43:12,005 - dependencies.auth - ERROR - Authentication error: 401: Invalid token
+2026-04-15 22:43:12,005 - core.database - ERROR - Database session error: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 534, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
+2026-04-15 22:43:12,014 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.0143s
+2026-04-15 22:43:12,016 - core.database - ERROR - Failed to create database session: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 534, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
+2026-04-15 22:47:51,429 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-04-15 22:47:51,431 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0015s
+2026-04-15 22:47:51,432 - dependencies.auth - ERROR - Authentication error: 401: Invalid token
+2026-04-15 22:47:51,432 - core.database - ERROR - Database session error: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 534, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
+2026-04-15 22:47:51,437 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.0080s
+2026-04-15 22:47:51,438 - core.database - ERROR - Failed to create database session: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 534, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
+2026-04-15 22:52:58,471 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-04-15 22:52:58,472 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0010s
+2026-04-15 22:52:58,473 - dependencies.auth - ERROR - Authentication error: 401: Invalid token
+2026-04-15 22:52:58,473 - core.database - ERROR - Database session error: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 534, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
+2026-04-15 22:52:58,480 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.0091s
+2026-04-15 22:52:58,482 - core.database - ERROR - Failed to create database session: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 534, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
+2026-04-15 23:02:04,380 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-04-15 23:02:04,382 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0020s
+2026-04-15 23:02:04,384 - dependencies.auth - ERROR - Authentication error: 401: Invalid token
+2026-04-15 23:02:04,385 - core.database - ERROR - Database session error: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 534, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
+2026-04-15 23:02:04,393 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.0125s
+2026-04-15 23:02:04,395 - core.database - ERROR - Failed to create database session: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 534, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
+2026-04-15 23:15:36,629 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-04-15 23:15:36,631 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0015s
+2026-04-15 23:15:36,633 - dependencies.auth - ERROR - Authentication error: 401: Invalid token
+2026-04-15 23:15:36,633 - core.database - ERROR - Database session error: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 534, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
+2026-04-15 23:15:36,638 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.0090s
+2026-04-15 23:15:36,641 - core.database - ERROR - Failed to create database session: 401: Invalid authentication credentials
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 33, in verify_token
+    payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 174, in decode
+    _validate_claims(
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 497, in _validate_claims
+    _validate_exp(claims, leeway=leeway)
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\jose\jwt.py", line 331, in _validate_exp
+    raise ExpiredSignatureError("Signature has expired.")
+jose.exceptions.ExpiredSignatureError: Signature has expired.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 37, in get_current_user
+    user = await verify_token(token, db)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\services\auth_jwt.py", line 38, in verify_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+fastapi.exceptions.HTTPException: 401: Invalid token
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Projects\attendance\app\backend\core\database.py", line 534, in get_db
+    yield session
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 417, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LRP\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 676, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\attendance\app\backend\dependencies\auth.py", line 47, in get_current_user
+    raise HTTPException(
+fastapi.exceptions.HTTPException: 401: Invalid authentication credentials
